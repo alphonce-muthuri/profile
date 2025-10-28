@@ -57,8 +57,8 @@ export default function Portfolio() {
     {
       company: 'Atlancis Technologies',
       role: 'Software Engineer',
-      description: 'Developed automation systems and API integrations for enterprise clients. Built monitoring solutions and internal tools.',
-      technologies: ['Python', 'Zabbix', 'APIs', 'Automation']
+      description: 'Built monitoring solutions and migration of their ticketing system. Was also involved in migration and development of Kebs website',
+      technologies: ['Django', 'Zabbix', 'Perl', 'Automation']
     },
     {
       company: 'Pacti LLp',
