@@ -69,7 +69,7 @@ export default function Portfolio() {
     {
       company: 'BlisGlobal',
       role: 'Software Developer',
-      description: 'Worked on educating robotics to smaller',
+      description: 'Worked on educating robotics to students aged 8-17',
       technologies: ['c++', 'Java', 'scratch', 'Arduino']
     }
   ];
